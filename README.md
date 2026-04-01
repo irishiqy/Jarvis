@@ -152,7 +152,11 @@ docker run -p 8000:8000 -e OPENAI_API_KEY=sk-... jarvis
 
 ## Contributing
 
-Contributions are welcome! Feel free to open issues or submit pull requests.
+Thanks to all contributors who help improve this project!Contributions are welcome! Feel free to open issues or submit pull requests.
+
+- @irishiqy
+
+
 
 ## License
 
